@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+cv:
+  name: Natanael Delatorre Junior
+  headline: AI Engineer
+  location: Porto, Portugal
+  email: natanael.delatorrejr@live.com
+  phone:
+  social_networks:
+    - network: LinkedIn
+      username: ndelatorre
+    - network: GitHub
+      username: shinkenuu
+  sections:
+    experience:
+      - company: Seven.One Tech Hub
+        position: AI Engineer
+        start_date: 2024-04
+        end_date: present
+        highlights:
+          - Built video content interpretation system using audio transcripts and image processing
+          - Developed LLM agents to support discoverability for business analysts
+          - Reduced costs by semantically clustering redundant Tableau workbooks
+          - 'Technical Stack: Python, FastAPI, LLM, VLM, n8n, ChatGPT, GPT4, Gemini Flash, HuggingFace, PyTorch, AWS (ECS, ECR, Fargate, Lambda, Step Functions), Kubernetes'
+      - company: GetEinstein
+        position: AI Engineer
+        start_date: 2023-07
+        end_date: 2023-12
+        location: Contract
+        highlights:
+          - Developed AI study assistant serving elementary and high school students grounded on their school's textbooks (RAG)
+          - Created subject-specific chatbot intelligence with personalized communication
+          - Implemented adaptive learning system tailored to individual student needs
+          - 'Technical Stack: Python, Django, FastAPI, HuggingFace, OpenAI API, Langchain, Weaviate, PostgreSQL, MongoDB, Azure'
+      - company: Artoh
+        position: Technical Lead
+        start_date: 2022-09
+        end_date: 2023-06
+        highlights:
+          - Integrated e-commerce, advertising, and banking platforms into single system
+          - Built complete fintech team and technology stack from ground up
+          - Rebuilt legacy system into modern multi-API integration platform
+          - Developed AI-powered chatbot for personalized user financial management
+          - 'Technical Stack: Node.js, Express, Python, Rasa 3, LangChain, OpenAI API, MongoDB, AWS (Elastic Beanstalk, API Gateway)'
+      - company: Tembici
+        position: Software Engineer
+        start_date: 2021-06
+        end_date: 2022-08
+        highlights:
+          - Designed and implemented real-time bike stations rebalancing recommender system
+          - Reduced operational costs and improved user experience through intelligent station management
+          - Developed interactive geographic clustering analysis tools for station allocation optimization
+          - Reduced critical systems requests latency from 3 minutes to ~140 milliseconds
+          - 'Technical Stack: Python, FastAPI, Django, scikit-learn, pandas, PostGIS, MongoDB, PostgreSQL, BigQuery, GCP, AWS'
+      - company: Newton Labs
+        position: Software Engineer
+        start_date: 2020-03
+        end_date: 2021-05
+        highlights:
+          - Delivered end-to-end NLP text classifier saving 2 hours/day for recruiters
+          - Architected and implemented from stratch all the company services
+          - Automated candidate screening and contacting in LinkedIn
+          - 'Technical Stack: Python, FastAPI, Flask, NLTK, Selenium, SQLAlchemy, MongoDB, MySQL, RabbitMQ, Docker, AWS, GCP'
+      - company: NeuralMed
+        position: Software Engineer
+        start_date: 2019-09
+        end_date: 2020-03
+        highlights:
+          - Fell in love with the DICOM protocol for medical imaging
+          - Implemented AI-driven patient prioritization system
+          - Translated Golang system into Python for company-wide code understanding and maintenance
+          - 'Technical Stack: Python, Flask, Golang, pydicom, SQLAlchemy, MySQL, MongoDB, Celery, RabbitMQ, Docker, AWS (ECR, EC2, RDS)'
+      - company: Telefonica
+        position: Software Engineer
+        start_date: 2019-02
+        end_date: 2019-08
+        location: Contract
+        highlights:
+          - Developed the customer-facing intelligent assistant dialogs and middlewares
+          - Built scalable event-driven architecture for AI system integration
+          - 'Technical Stack: Node.js, TypeScript, Python, Kafka, EventHubs, Kubernetes, Docker'
+      - company: BoaConsulta
+        position: Python Developer
+        start_date: 2018-09
+        end_date: 2019-01
+        location: Contract
+        highlights:
+          - Optimized and further developed ETL pipelines for marketing analytics
+          - Performance-tuned data processing workflows
+          - 'Technical Stack: Python, SQLAlchemy, MongoDB, MySQL, Docker'
+      - company: Concrete Solutions
+        position: Full Stack Python Developer
+        start_date: 2017-09
+        end_date: 2018-09
+        highlights:
+          - Developed a microservice extracted from a financial monolithic system
+          - Developed 2D game for internal training
+          - Created Python training materials for team knowledge sharing
+          - 'Technical Stack: Python, Django, Django REST Framework, Flask, Pyramid, SQLAlchemy, PostgreSQL, Redis, Celery, Godot, Docker'
+      - company: JATO Dynamics do Brasil Ltda
+        position: Software Architect and Developer
+        start_date: 2015-08
+        end_date: 2017-07
+        highlights:
+          - Architected data monitoring and reporting system
+          - Gamified sales processes for transparency and motivation
+          - Implemented company-wide process automation solutions
+          - 'Technical Stack: Python, C#, Unity5, WCF, Entity Framework, MongoDB, SQLServer, Docker, Raspberry Pi'
+      - company: Direct One
+        position: Software Analyst
+        start_date: 2014-10
+        end_date: 2015-08
+        highlights:
+          - Automated ETL pipeline monitoring and alerting
+          - Developed PDF data extraction system
+          - 'Technical Stack: C#, .NET, Entity Framework, Delphi, HTML, CSS, JavaScript, jQuery, SQLServer, Firebird DB, IIS'
+    education:
+      - institution: DataCamp
+        area: Professional Data Scientist
+        degree: Certification
+        start_date: 2021
+        end_date: 2022
+      - institution: Udacity
+        area: Machine Learning Engineer
+        degree: Nanodegree
+        start_date: 2018
+        end_date: 2019
+      - institution: FIAP
+        area: Computer Engineering
+        degree: BS
+        start_date: 2013
+        end_date: 2017
+    skills:
+      - label: AI/ML
+        details: HuggingFace, PyTorch, scikit-learn, NLTK, spaCy, LangChain, Rasa, OpenAI API, Google Gemini, Anthropic Claude
+      - label: Languages
+        details: Python, JavaScript, TypeScript, C#, Golang, Lua
+      - label: Backend Frameworks
+        details: FastAPI, Django, Flask, Express.js
+      - label: Databases
+        details: PostgreSQL, MySQL, SQLServer, MongoDB, ElaticSearch, BigQuery, Weaviate, Redis
+      - label: Cloud & Infrastructure
+        details: AWS (ECS, ECR, Fargate, Lambda, Step Functions, Elastic Beanstalk, API Gateway, EC2, RDS), GCP, Azure, Kubernetes, Docker
+      - label: DevOps & Tools
+        details: GitLab, GitHub Actions, RabbitMQ, Kafka, Celery, pytest
+design:
+  theme: engineeringclassic
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: true
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: '2026-02-05'
+  render_command:
+    design:
+    locale:
+    typst_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.md
+    html_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.html
+    png_path: rendercv_output/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []
